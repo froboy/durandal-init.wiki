@@ -2,6 +2,10 @@
 
 [[A-Complicated-Page-Title-(really)]]
 
+with different case?
+
+[[a-complicated-page-title-(really)]]
+
 **MW relative link with text**
 
 [[A link|A-Complicated-Page-Title-(really)]]
